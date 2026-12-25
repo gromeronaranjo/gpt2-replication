@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 import math
 import torch
-import tqdm
+from tqdm.auto import tqdm
 
 
 class CustomLoader():
